@@ -4,10 +4,11 @@
 <details>
 <summary>기획</summary>
 
--   아이디어 기획서
--   화면 기획서
--   기능 목록
--   기능 개발 우선 순위
+-   [아이디어 기획서](https://github.com/connect-foundation/2019-21/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+-   [화면 기획서](https://github.com/connect-foundation/2019-21/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+-   [기능 목록](https://github.com/connect-foundation/2019-21/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
+-   [기능별 요구사항](https://github.com/connect-foundation/2019-21/wiki/%EA%B8%B0%EB%8A%A5%EB%B3%84-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+-   [기능 개발 우선 순위](https://github.com/connect-foundation/2019-21/wiki/%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EC%9A%B0%EC%84%A0-%EC%88%9C%EC%9C%84)
 
 </details>
 
