@@ -4,7 +4,25 @@
 
 
 <details>
-<summary>기획서</summary>
+<summary>기획</summary>
+
+- 아이디어 기획서
+- 화면 기획서
+- 기능 목록
+
+</details>
+
+
+<details>
+<summary>발표 자료</summary>
+
+- week 1
+- week 2
+- week 3
+- week 4
+- week 5
+- week 6
+- week 7
 
 
 </details>
@@ -22,6 +40,6 @@
 </details>
 
 <details>
-<summary>회의록</summary>
+<summary>학습 자료</summary>
 
 </details>
