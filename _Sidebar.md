@@ -9,9 +9,18 @@
 - 아이디어 기획서
 - 화면 기획서
 - 기능 목록
-
+- 기능 구현 우선 순위
 </details>
 
+
+<details>
+<summary>설계</summary>
+- react component
+- DB
+- server infra
+- 실시간 동기화 방식
+- end point
+</details>
 
 <details>
 <summary>발표 자료</summary>
