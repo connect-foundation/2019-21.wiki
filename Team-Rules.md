@@ -29,6 +29,7 @@
 -   github flow를 기본 전략을 따릅니다.
 -   브렌치 병합은 rebase 방식을 권장합니다.
 -   브렌치 명명 규칙은 git flow의 규칙을 따른다.
+-   PR을 하기전에 eslint를 사용하여 lint error가 없는지 확인합니다.
 
 # git Commit 규칙
 
@@ -36,8 +37,8 @@
 -   두번쨰 줄은 공백만 남깁니다.
 -   세번쨰 줄부터 커밋에 관한 내용을 적습니다.
 -   커밋 내용 형식은 markdown 형식을 권장합니다.
+-   커밋된 코드는 prettier로 정리되어야합니다.
 -   git commit message의 라벨은 다음과 같습니다.
-
     -   feat: 새로운 기능 추가
     -   delete: 기능 삭제
     -   fix: 버그 수정
