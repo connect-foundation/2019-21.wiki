@@ -9,7 +9,9 @@
 
 # Code review
 
--   todo fill this contents
+-   모든 PR은 적어도 한명의 reviewer에 의해 리뷰되어져야합니다.
+-   페어 코딩 및 2인 이상이 설계한경우 이미 리뷰된것으로 간주 할 수 있습니다.
+  
 
 # Coding Convention
 
