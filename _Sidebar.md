@@ -26,13 +26,14 @@
 <details>
 <summary>발표 자료</summary>
 
--   week 1
--   week 2
--   week 3
--   week 4
--   week 5
--   week 6
--   week 7
+-   [week 1]()
+-   [week 2]()
+-   [week 3]()
+-   [week 4]()
+-   [week 5]()
+-   [week 6]()
+-   [week 7]()
+
 
 </details>
 
@@ -46,6 +47,20 @@
 -   [2019.11.11](https://github.com/connect-foundation/2019-21/wiki/2019.11.11-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
+
+<details>
+<summary>week 별 스프린트 회의록</summary>
+
+-   [week 2](https://github.com/connect-foundation/2019-21/wiki/Week-2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+-   [week 3]()
+-   [week 4]()
+-   [week 5]()
+-   [week 6]()
+-   [week 7]()
+
+
+</details>
+
 
 <details>
 <summary>학습 자료</summary>
