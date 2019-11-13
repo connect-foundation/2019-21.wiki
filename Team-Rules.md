@@ -16,6 +16,8 @@
 # Coding Convention
 
 -   js의 코딩 컨벤션은 [eslint-config-naver](https://github.com/naver/eslint-config-naver/blob/master/STYLE_GUIDE.md) 을 따릅니다.
+- CSS 방식은 `styled component` 로 합니다.
+- CSS 라이브러리sms `material-ui` 를 사용합니다.
 
 # 개발 환경
 
