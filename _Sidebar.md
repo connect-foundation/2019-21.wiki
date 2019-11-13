@@ -23,6 +23,16 @@
 
 </details>
 
+
+
+
+
+<details>
+<summary>개발 및 배포 환경 설정</summary>
+
+- [클라우드 기본 및 배포 설정](https://github.com/connect-foundation/2019-21/wiki/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%84%9C%EB%B2%84-%EA%B8%B0%EB%B3%B8-%EB%B0%8F-%EB%B0%B0%ED%8F%AC-%EC%84%B8%ED%8C%85)
+
+</details>
 <details>
 <summary>발표 자료</summary>
 
@@ -36,6 +46,9 @@
 
 
 </details>
+
+
+
 
 <details>
 <summary>데일리 스크럼</summary>
