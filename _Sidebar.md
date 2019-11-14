@@ -60,6 +60,7 @@
 -   [2019.11.11](https://github.com/connect-foundation/2019-21/wiki/2019.11.11-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 -   [2019.11.12](https://github.com/connect-foundation/2019-21/wiki/2019.11.12-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 -   [2019.11.13](https://github.com/connect-foundation/2019-21/wiki/2019.11.13-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+-   [2019.11.14](https://github.com/connect-foundation/2019-21/wiki/2019.11.14-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
