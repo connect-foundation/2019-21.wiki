@@ -88,7 +88,7 @@
 
 
 <summary>기술 공유</summary>
--    [week 2]()
+
 -    [week 3](https://github.com/connect-foundation/2019-21/wiki/week3-%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 
 </details>
