@@ -22,12 +22,7 @@
 .... todo
 ```
 
-## 위키 링크
 
-[wiki](https://github.com/connect-foundation/2019-21/wiki)
-
-## ERD
-![alt](./docs/diagram.png)
 
 ## 팀원
 
