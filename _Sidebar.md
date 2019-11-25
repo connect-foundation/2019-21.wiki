@@ -77,7 +77,7 @@
 
 -   [week 2](https://github.com/connect-foundation/2019-21/wiki/Week-2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 -   [week 3](https://github.com/connect-foundation/2019-21/wiki/week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
--   [week 4]()
+-   [week 4](https://github.com/connect-foundation/2019-21/wiki/week4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 -   [week 5]()
 -   [week 6]()
 -   [week 7]()
