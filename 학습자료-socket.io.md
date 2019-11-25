@@ -3,7 +3,7 @@
 - [socket.io 설명 및 예제코드](https://poiemaweb.com/nodejs-socketio)
 - [socket.io란?](https://nesoy.github.io/articles/2017-04/Socket.io)
 
-##### react 에서 사용해보기 ( simple 채팅 구현)
+##### react 에서 사용해보기 ( simple Broad Cast 구현)
 
 - client 와 server 에 socket.io 설치
 
