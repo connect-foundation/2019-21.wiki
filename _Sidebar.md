@@ -87,10 +87,15 @@
 
 
 <details>
-
-
 <summary>기술 공유</summary>
 
 -    [week 3](https://github.com/connect-foundation/2019-21/wiki/week3-%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
+
+</details>
+
+<details>
+<summary>학습 자료</summary>
+
+-  [socket.io](https://github.com/connect-foundation/2019-21/wiki/%ED%95%99%EC%8A%B5%EC%9E%90%EB%A3%8C-socket.io)
 
 </details>
