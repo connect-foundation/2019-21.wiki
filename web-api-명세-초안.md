@@ -18,8 +18,8 @@
 
 # host user login
 
-    -   ????
-    -   네이버 오어스를 버린다
+    -   oath login
+
 
 # guest api - question tab - 질문 추가
 
@@ -630,17 +630,6 @@ const req = {
     };
     ```
 
-# host 질문 실시간 fetching
-
-    guest 와 동일
-
-# host api 질문 수정
-
-    guest 와 동일
-
-# host api 질문 삭제
-
-    guest 와 동일
 
 # host api 투표 생성
 
@@ -911,26 +900,3 @@ const hashTag = {
 
 }
 ```
-
-# socket.io CORS 설정
-
-socket.io CORS 통과 되도록 설정
-
-# react side socket io
-
--  [*] 초기화 코드 basecode
--  [*] handling interface 설계 basecode
-
-# socket io server base code
-
--   name space & room id = eventcode 로 통일
--   emit event name = `${target}_${reqType}`
--   ex) question_reply_like/delete
-
-*   [*] 서버 start &빌드 스크립트 넣기
-*   [*] express 서버와 분리
-*   핸들러 부분 클로저료 래핑 하기
-*   핸들러별 폴더 및 파일 분리
-*   로깅되어야함
-*   room별로 서버 보내주는 코드 추상화 시키기
-*   name space server DB event table 과 동기화
