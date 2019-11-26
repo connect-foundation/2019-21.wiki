@@ -19,7 +19,7 @@
 -   DB
 -   server infra
 -   실시간 동기화 방식
--   end point
+-   [web api](https://github.com/connect-foundation/2019-21/wiki/web-api-%EB%AA%85%EC%84%B8-%EC%B4%88%EC%95%88)
 
 </details>
 
