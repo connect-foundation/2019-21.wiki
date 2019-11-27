@@ -6,7 +6,7 @@
 
 * websocket guest 클라이언트 side
     * 1순위
-    * + react 상태 관리
+    * react 상태 관리
 
 * websocket host 클라이언트 side
     * 1순위
