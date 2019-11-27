@@ -20,6 +20,7 @@
 -   server infra
 -   실시간 동기화 방식
 -   [web api](https://github.com/connect-foundation/2019-21/wiki/web-api-%EB%AA%85%EC%84%B8-%EC%B4%88%EC%95%88)
+-   [frontend JSON scheme](https://github.com/connect-foundation/2019-21/wiki/frontend-data-scheme)
 
 </details>
 
