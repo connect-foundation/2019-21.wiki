@@ -12,7 +12,7 @@ const question = {
     date: Date,
     question: String,
     isAnonymous: Boolean, ==> Guest table에 추가함
-    status: String,
+    status: String, ==> Question table에 "state" 로 저장되어 있으므로 code에서도 state 로 변경함
     isStared: Boolean, ==> Question table에 추가함
     isShowEditButton: Boolean, ==> join 으로 가져옴
     isLike: Boolean, ==> join 으로 가져옴
