@@ -1,21 +1,22 @@
 
 # data types - question
-
+## updated 
+- 2019-11-27 by hkwon
 ```javascript
 const question = {
     id: ID,
     eventId: ID,
-    userName: String,
+    userName: String, ==> join 으로 가져옴
     guestId: ID,
     hostId: ID?,
     date: Date,
     question: String,
-    isAnonymous: Boolean,
+    isAnonymous: Boolean, ==> Guest table에 추가함
     status: String,
-    isStared: Boolean,
-    isShowEditButton: Boolean,
-    isLike: Boolean,
-    likeCount: Number,
+    isStared: Boolean, ==> Question table에 추가함
+    isShowEditButton: Boolean, ==> join 으로 가져옴
+    isLike: Boolean, ==> join 으로 가져옴
+    likeCount: Number, ==> join 으로 가져옴
     emoji:[emoji],
     reply:[reply]
 }
