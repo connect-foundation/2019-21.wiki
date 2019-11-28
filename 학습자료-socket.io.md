@@ -44,7 +44,7 @@ socketClient.on("connect", () => { console.log("connection server"); });
 
   
 
-#### borad cast 연습 시나리오
+#### broad cast 연습 시나리오
 
 - `3` 개의 클라이언트(브라우저) 가 동시에 한 서버에 접속했을 때,  한 클라이언트에서 `emit`  버튼을 
   클릭하면 나머지 `2` 개의 브라우저의 `console` 에 메세지가 출력되도록 하는 예제를 작성.
