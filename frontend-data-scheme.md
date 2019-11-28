@@ -2,6 +2,8 @@
 # data types - question
 ## updated 
 - 2019-11-27 by hkwon
+- 2019-11-28 by teihong93
+
 ```javascript
 const question = {
     id: ID,
@@ -21,6 +23,24 @@ const question = {
     reply:[reply]
 }
 ```
+graphQl 구현체
+```graphQl
+type Question {
+	id: Int!
+	eventId: Int!
+	guestName: String!
+	guestUuid: ID!
+	date: String!
+	content: String!
+	isAnonymous: Boolean!
+	state: String!
+	isStared: Boolean!
+	isLike: Boolean!
+	likeCount: Int!
+	emojis: [Emoji]!
+	replies: [Question]!
+}
+```
 
 # data types - emoji
 
@@ -32,6 +52,17 @@ const emoji ={
     didIPicked:Boolean
     questionId:ID,
     userId:ID
+}
+```
+graphQl 구현체
+``` graphQl
+type Emoji {
+	id: Int!
+	emojiName: String!
+	count: Int!
+	questionId: Int!
+	guestId: ID!
+	didIPicked: Boolean!
 }
 ```
 
