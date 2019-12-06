@@ -16,7 +16,7 @@
 <summary>설계</summary>
 
 -   react component
--   DB
+-   [DB schema](https://github.com/connect-foundation/2019-21/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
 -   server infra
 -   실시간 동기화 방식
 -   [web api](https://github.com/connect-foundation/2019-21/wiki/web-api-%EB%AA%85%EC%84%B8-%EC%B4%88%EC%95%88)
