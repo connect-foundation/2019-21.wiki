@@ -16,8 +16,9 @@
 
 ## Usage
 
+### start local dev mode
 ```sh
-.... todo
+yarn start
 ```
 
 
