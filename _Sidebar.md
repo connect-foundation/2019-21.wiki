@@ -34,6 +34,7 @@
 - [클라우드 기본 및 배포 설정](https://github.com/connect-foundation/2019-21/wiki/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%84%9C%EB%B2%84-%EA%B8%B0%EB%B3%B8-%EB%B0%8F-%EB%B0%B0%ED%8F%AC-%EC%84%B8%ED%8C%85)
 
 </details>
+
 <details>
 <summary>발표 자료</summary>
 
@@ -66,6 +67,8 @@
 -   [2019.12.03](https://github.com/connect-foundation/2019-21/wiki/2019.12.03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 -   [2019.12.04](https://github.com/connect-foundation/2019-21/wiki/2019.12.04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 -   [2019.12.09](https://github.com/connect-foundation/2019-21/wiki/2019.12.09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+</details>
 
 <details>
 <summary>week 별 스프린트 회의록</summary>
